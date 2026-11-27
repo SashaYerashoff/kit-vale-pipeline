@@ -1,0 +1,78 @@
+{
+  "title": "Leave the Room In",
+  "audio": "private-media/master.mp3",
+  "cuts": "cuts.json",
+  "lyrics": "lyrics.csv",
+  "sources": {
+    "off": "off.jpg",
+    "glass": "glass.jpg",
+    "control": "control.jpg",
+    "crowd": "private-media/crowd.jpg",
+    "control_flow": "private-media/control-flow.mp4",
+    "booth_flow": "private-media/booth-flow.mp4",
+    "hands": "private-media/hands.mp4",
+    "hands2": "private-media/hands2.mp4",
+    "engineer": "private-media/engineer.mp4",
+    "stage": "private-media/stage.mp4",
+    "stage2": "private-media/stage2.mp4",
+    "arena": "private-media/arena.mp4",
+    "arena2": "private-media/arena2.mp4",
+    "closeup": "private-media/closeup.mp4",
+    "rewind": "private-media/rewind.mp4",
+    "corridor": "private-media/corridor.mp4",
+    "lens": "private-media/lens.mp4"
+  },
+  "panels": [
+    {
+      "from": 5.1,
+      "to": 8.583,
+      "label": "CAMERA 01 / TALLY",
+      "state": "RECORDING"
+    },
+    {
+      "from": 39.0,
+      "to": 42.208,
+      "label": "PLAYBACK",
+      "state": "PREVIOUS TAKE",
+      "x": 112,
+      "y": 69
+    },
+    {
+      "from": 47.5,
+      "to": 53.75,
+      "label": "PLAYBACK",
+      "state": "GOOD SIDE",
+      "x": 112,
+      "y": 69
+    },
+    {
+      "from": 57.625,
+      "to": 59.292,
+      "label": "PROGRAM OUT",
+      "state": "PICTURE OFF",
+      "x": 514,
+      "y": 291
+    },
+    {
+      "from": 78.0,
+      "to": 80.458,
+      "label": "PROGRAM OUT",
+      "state": "PICTURE OFF",
+      "x": 514,
+      "y": 291
+    },
+    {
+      "from": 99.0,
+      "to": 102.083,
+      "label": "ROOM MIC",
+      "state": "OPEN",
+      "x": 514,
+      "y": 291
+    }
+  ],
+  "title_card": {
+    "from": 0.42,
+    "to": 2.5,
+    "artist": "KIT VALE"
+  }
+}

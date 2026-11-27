@@ -1,0 +1,7 @@
+__pycache__/
+rendered/
+private-media/
+*.mp4
+*.mp3
+*.wav
+*.flac

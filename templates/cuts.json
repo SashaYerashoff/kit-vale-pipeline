@@ -1,0 +1,4 @@
+[
+  {"at": 0.0, "src": "opening", "in": 0.0, "speed": 1.0},
+  {"at": 4.0, "src": "portrait", "motion": "push"}
+]

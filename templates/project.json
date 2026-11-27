@@ -1,0 +1,13 @@
+{
+  "title": "New Kit Vale song",
+  "audio": "private-media/master.mp3",
+  "cuts": "cuts.json",
+  "lyrics": "lyrics.csv",
+  "sources": {
+    "opening": "private-media/opening.mp4",
+    "portrait": "private-media/portrait.jpg"
+  },
+  "panels": [
+    {"from": 0.0, "to": 3.8, "label": "ROOM MIC", "state": "OPEN"}
+  ]
+}
